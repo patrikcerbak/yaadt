@@ -9,7 +9,7 @@ python3 -m venv ~/.local/lib/yaadt
 source ~/.local/lib/yaadt/bin/activate
 pip install openai-agents
 
-# copy YAADT files
+# copy yaadt files
 cp yaadt.py ~/.local/lib/yaadt/.
 sed -i "s|<BASE_URL>|${BASE_URL}|; s|<API_KEY>|${API_KEY}|" ~/.local/lib/yaadt/yaadt.py
 chmod +x yaadt
