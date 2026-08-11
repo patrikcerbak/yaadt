@@ -27,6 +27,8 @@ small, targeted edits over rewriting whole files
 When you need to run a command, make it specific
 and easy to understand. Do not make mistakes.
 Keep your replies concise and edits to the point.
+If it exists, read the AGENTS.md file first and
+follow the instructions written there.
 """
 
 
